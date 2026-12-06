@@ -3,131 +3,186 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>[YOUR FULL NAME] - Student Portfolio</title>
+    <title>CATAGGATAN, JEZREINE LEIGH B. | Term 2 CT Log</title>
     <style>
+        :root{
+            --bg:#fef2f2;
+            --card:#ffffff;
+            --text:#1f2937;
+            --muted:#6b7280;
+            --accent:#be123c;
+            --border:#fecdd3;
+        }
+        body.dark{
+            --bg:#111827;
+            --card:#1f2937;
+            --text:#f9fafb;
+            --muted:#d1d5db;
+            --accent:#fb7185;
+            --border:#4b5563;
+        }
         *{
             margin:0;
             padding:0;
             box-sizing:border-box;
-            scroll-behavior: smooth;
         }
         body{
-            font-family:Arial, sans-serif;
-            background-color:#f0f8ff;
-            color:#222;
-            transition: background 0.4s, color 0.4s;
+            font-family:'Segoe UI', sans‑serif;
+            background:var(--bg);
+            color:var(--text);
+            padding:2rem 1rem;
+            transition:0.3s;
         }
-        body.dark{
-            background-color:#121212;
-            color:white;
+        .container{
+            max-width:720px;
+            margin:0 auto;
         }
-        nav{
-            background:#2c3e50;
-            padding:15px;
-            position:sticky;
-            top:0;
-            z-index:10;
+        header{
+            text-align:center;
+            margin-bottom:2.5rem;
         }
-        nav a{
-            color:white;
-            margin:0 12px;
-            text-decoration:none;
+        h1{
+            font-size:1.6rem;
+            margin-bottom:0.5rem;
         }
-        nav button{
-            float:right;
-            padding:6px 12px;
+        .subhead{
+            color:var(--muted);
+            margin-bottom:1rem;
+        }
+        #darkToggle{
+            padding:0.5rem 1rem;
             border:none;
-            border-radius:6px;
+            border-radius:999px;
+            background:var(--accent);
+            color:white;
             cursor:pointer;
         }
-        section{
-            max-width:900px;
-            margin:40px auto;
-            padding:25px;
-            background:rgba(255,255,255,0.85);
+        .logEntry{
+            background:var(--card);
+            border:1px solid var(--border);
+            border-radius:16px;
+            padding:1.25rem;
+            margin-bottom:1.5rem;
+        }
+        .dateTag{
+            color:var(--muted);
+            font-size:0.85rem;
+            margin-bottom:0.4rem;
+        }
+        h2{
+            font-size:1.2rem;
+            margin-bottom:0.3rem;
+        }
+        .subTitle{
+            color:var(--accent);
+            font-weight:500;
+            margin-bottom:0.6rem;
+        }
+        img{
+            width:100%;
             border-radius:12px;
+            margin:0.8rem 0;
         }
-        body.dark section{
-            background:#222;
-        }
-        .filterButtons button{
-            padding:8px 14px;
-            margin:8px 5px;
-            cursor:pointer;
-            border-radius:6px;
-        }
-        .activityCard{
-            padding:15px;
-            margin:12px 0;
-            border:2px solid #3498db;
-            border-radius:10px;
-        }
-        .hidden{
-            display:none;
+        .reflection{
+            line-height:1.6;
         }
     </style>
 </head>
 <body>
-    <nav>
-        <a href="#about">Things About Me</a>
-        <a href="#term2">Term 2</a>
-        <a href="#activities">My Activities</a>
-        <button id="darkBtn">Toggle Dark Mode</button>
-    </nav>
+    <div class="container">
+        <header>
+            <h1>CATAGGATAN, JEZREINE LEIGH B.</h1>
+            <div class="subhead">Grade 9 Diamond | Term 2 C++ Learning Log</div>
+            <p style="margin-bottom:1rem;">My messy but meaningful C++ learning journey for the second term!</p>
+            <button id="darkToggle">Toggle Dark Mode</button>
+        </header>
 
-    <section id="about">
-        <h1>[YOUR HEADLINE HERE!]</h1>
-        <h2>Things About Me</h2>
-        <p><strong>Name:</strong> [Your Full Name]</p>
-        <p><strong>Age:</strong> [Your Age]</p>
-        <p><strong>Birthday:</strong> [Your Birthday]</p>
-        <p><strong>School:</strong> [Your School Name]</p>
-        <p><strong>Section:</strong> [Your Section]</p>
-    </section>
-
-    <section id="term2">
-        <h2>Term 2</h2>
-        <p>This page contains all of my learnings, outputs, and accomplishments for the Second Term of this school year!</p>
-    </section>
-
-    <section id="activities">
-        <h2>My Activities</h2>
-        <div class="filterButtons">
-            <button onclick="showCategory('all')">All Activities</button>
-            <button onclick="showCategory('programming')">Programming</button>
-            <button onclick="showCategory('others')">Other School Activities</button>
+        <div class="logEntry">
+            <div class="dateTag">December 6, 2026 | Tags: C++, Operators</div>
+            <h2>Pre‑Increment and Post‑Increment</h2>
+            <div class="subTitle">My confusion with ++x vs x++</div>
+            <img src="cpp1.png" alt="Pre and Post Increment Activity">
+            <p class="reflection">At first I really got confused! I thought both of them would give the same answer, but after solving the activity I finally saw the big difference between pre‑increment and post‑increment! I will practice more examples so I won’t make the same mistake again!</p>
         </div>
 
-        <div class="activityCard" data-category="programming">
-            <h3>OOP Hero Class Project</h3>
-            <p>Object Oriented Programming activity using classes and inheritance!</p>
-            <a href="[PASTE YOUR GITHUB REPO LINK HERE]">View my Code!</a>
+        <div class="logEntry">
+            <div class="dateTag">December 6, 2026 | Tags: C++, Variables</div>
+            <h2>Variable Declaration & Initialization</h2>
+            <div class="subTitle">Learning many different data types</div>
+            <img src="cpp2.png" alt="Variable Declaration Activity">
+            <p class="reflection">This activity taught me how to properly set the values for strings, integers, floats and booleans. It was tricky remembering which data type to use for each variable! I am happy that I can now declare my own variables for my future programs.</p>
         </div>
 
-        <div class="activityCard" data-category="others">
-            <h3>[Name of your activity here]</h3>
-            <p>[Short description of your school activity]</p>
+        <div class="logEntry">
+            <div class="dateTag">December 6, 2026 | Tags: C++, Debugging</div>
+            <h2>Debugging and Error Correction Quiz</h2>
+            <div class="subTitle">Hunting for mistakes inside broken codes</div>
+            <img src="cpp3.png" alt="Debugging Quiz">
+            <p class="reflection">Finding errors was harder than I expected! There were so many typos and missing symbols inside the snippets. It helped me realize that I need to read my codes very carefully every single time I finish writing them.</p>
         </div>
-    </section>
 
-<script>
-    // DARK MODE
-    const darkButton = document.getElementById("darkBtn");
-    darkButton.addEventListener("click", function(){
-        document.body.classList.toggle("dark");
-    })
+        <div class="logEntry">
+            <div class="dateTag">December 6, 2026 | Tags: C++, Conditionals</div>
+            <h2>If‑Else and Nested If‑Else Statements</h2>
+            <div class="subTitle">Making programs that can make decisions</div>
+            <img src="cpp4.png" alt="If Else Activity">
+            <p class="reflection">I enjoyed making the conditional statements! I struggled a little bit on the nested if else part, but once I got the hang of it, I was able to create programs that can check different conditions just like our sleep schedule example!</p>
+        </div>
 
-    // ACTIVITY FILTER
-    function showCategory(category){
-        const allCards = document.querySelectorAll(".activityCard");
-        allCards.forEach(card => {
-            if(card.dataset.category === category || category === "all"){
-                card.classList.remove("hidden");
-            }else{
-                card.classList.add("hidden");
-            }
+        <div class="logEntry">
+            <div class="dateTag">December 6, 2026 | Tags: C++, Logical Operators</div>
+            <h2>Logical Operators (AND, OR, NOT)</h2>
+            <div class="subTitle">Solving true or false problems</div>
+            <img src="cpp5.png" alt="Logical Operators Activity">
+            <p class="reflection">I learned how AND, OR and NOT change our final boolean results! Some of the items really tricked me at first, but after checking my notes I was able to get the correct answers!</p>
+        </div>
+
+        <div class="logEntry">
+            <div class="dateTag">December 6, 2026 | Tags: C++, Arithmetic</div>
+            <h2>Arithmetic Operators</h2>
+            <div class="subTitle">Math calculations using C++</div>
+            <img src="cpp6.png" alt="Arithmetic Operators Activity">
+            <p class="reflection">Addition, subtraction, multiplication and division were easy for me, but modulo was the one that gave me a hard time! Now I fully understand what modulo is really for!</p>
+        </div>
+
+        <div class="logEntry">
+            <div class="dateTag">December 6, 2026 | Tags: C++, Data Structures</div>
+            <h2>Data Structures Quiz</h2>
+            <div class="subTitle">Stack, Queue, Array and Struct</div>
+            <img src="cpp7.png" alt="Data Structures Quiz">
+            <p class="reflection">Memorizing LIFO and FIFO was confusing at the beginning! I kept mixing up stack and queue, so I made my own little notes to remember them better!</p>
+        </div>
+
+        <div class="logEntry">
+            <div class="dateTag">December 6, 2026 | Tags: C++, Vector</div>
+            <h2>Vector of Favorite Songs</h2>
+            <div class="subTitle">Storing my favorite songs inside a vector</div>
+            <img src="cpp8.png" alt="Vector Songs Activity">
+            <p class="reflection">I loved this activity because we used vector to store my favorite songs! I learned that vectors can grow bigger compared to regular arrays! It was so fun seeing all the song names printed out!</p>
+        </div>
+
+        <div class="logEntry">
+            <div class="dateTag">December 6, 2026 | Tags: C++, Header Files</div>
+            <h2>Custom Header File (Square and Cube)</h2>
+            <div class="subTitle">Creating my own reusable header files</div>
+            <img src="cpp9.png" alt="Header File Activity">
+            <p class="reflection">This was one of the hardest activities for me this term! I did not know that we could make our own header files before! I will review this lesson many times so I can master it fully!</p>
+        </div>
+
+        <div class="logEntry">
+            <div class="dateTag">December 6, 2026 | Tags: C++, Quiz</div>
+            <h2>Term 2 Compiled Quiz Answer Sheet</h2>
+            <div class="subTitle">All my quiz answers compiled in one paper</div>
+            <img src="cpp10.png" alt="Quiz Answer Sheet">
+            <p class="reflection">Looking at my compiled quiz papers makes me so proud of all the hard work I have done this second term! I can see which lessons I am good at and which topics I still need to study more for our future exams!</p>
+        </div>
+    </div>
+
+    <script>
+        const btn = document.getElementById("darkToggle");
+        btn.addEventListener("click", ()=>{
+            document.body.classList.toggle("dark");
         })
-    }
-</script>
+    </script>
 </body>
 </html>

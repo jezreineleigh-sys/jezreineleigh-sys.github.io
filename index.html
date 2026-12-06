@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[YOUR FULL NAME] - Student Portfolio</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            scroll-behavior: smooth;
+        }
+        body{
+            font-family:Arial, sans-serif;
+            background-color:#f0f8ff;
+            color:#222;
+            transition: background 0.4s, color 0.4s;
+        }
+        body.dark{
+            background-color:#121212;
+            color:white;
+        }
+        nav{
+            background:#2c3e50;
+            padding:15px;
+            position:sticky;
+            top:0;
+            z-index:10;
+        }
+        nav a{
+            color:white;
+            margin:0 12px;
+            text-decoration:none;
+        }
+        nav button{
+            float:right;
+            padding:6px 12px;
+            border:none;
+            border-radius:6px;
+            cursor:pointer;
+        }
+        section{
+            max-width:900px;
+            margin:40px auto;
+            padding:25px;
+            background:rgba(255,255,255,0.85);
+            border-radius:12px;
+        }
+        body.dark section{
+            background:#222;
+        }
+        .filterButtons button{
+            padding:8px 14px;
+            margin:8px 5px;
+            cursor:pointer;
+            border-radius:6px;
+        }
+        .activityCard{
+            padding:15px;
+            margin:12px 0;
+            border:2px solid #3498db;
+            border-radius:10px;
+        }
+        .hidden{
+            display:none;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#about">Things About Me</a>
+        <a href="#term2">Term 2</a>
+        <a href="#activities">My Activities</a>
+        <button id="darkBtn">Toggle Dark Mode</button>
+    </nav>
+
+    <section id="about">
+        <h1>[YOUR HEADLINE HERE!]</h1>
+        <h2>Things About Me</h2>
+        <p><strong>Name:</strong> [Your Full Name]</p>
+        <p><strong>Age:</strong> [Your Age]</p>
+        <p><strong>Birthday:</strong> [Your Birthday]</p>
+        <p><strong>School:</strong> [Your School Name]</p>
+        <p><strong>Section:</strong> [Your Section]</p>
+    </section>
+
+    <section id="term2">
+        <h2>Term 2</h2>
+        <p>This page contains all of my learnings, outputs, and accomplishments for the Second Term of this school year!</p>
+    </section>
+
+    <section id="activities">
+        <h2>My Activities</h2>
+        <div class="filterButtons">
+            <button onclick="showCategory('all')">All Activities</button>
+            <button onclick="showCategory('programming')">Programming</button>
+            <button onclick="showCategory('others')">Other School Activities</button>
+        </div>
+
+        <div class="activityCard" data-category="programming">
+            <h3>OOP Hero Class Project</h3>
+            <p>Object Oriented Programming activity using classes and inheritance!</p>
+            <a href="[PASTE YOUR GITHUB REPO LINK HERE]">View my Code!</a>
+        </div>
+
+        <div class="activityCard" data-category="others">
+            <h3>[Name of your activity here]</h3>
+            <p>[Short description of your school activity]</p>
+        </div>
+    </section>
+
+<script>
+    // DARK MODE
+    const darkButton = document.getElementById("darkBtn");
+    darkButton.addEventListener("click", function(){
+        document.body.classList.toggle("dark");
+    })
+
+    // ACTIVITY FILTER
+    function showCategory(category){
+        const allCards = document.querySelectorAll(".activityCard");
+        allCards.forEach(card => {
+            if(card.dataset.category === category || category === "all"){
+                card.classList.remove("hidden");
+            }else{
+                card.classList.add("hidden");
+            }
+        })
+    }
+</script>
+</body>
+</html>
